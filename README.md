@@ -169,14 +169,11 @@ Phase 7 introduces **The Five-Head Story Machine** for K-12 and introductory AI 
 NLP-GAME-PROJECT/
 ├── .github/workflows/ci.yml       # Cross-platform CI matrix (Windows, Ubuntu, macOS; Py 3.10–3.12)
 ├── pyproject.toml                 # Modern PEP 518/621 packaging & coverage configuration
-├── requirements.txt               # Pinned project dependencies
 ├── pytest.ini                     # Pytest configuration
 ├── LICENSE                        # MIT Open Source License
 ├── CONTRIBUTING.md                # Contributor & testing guidelines
 ├── CITATION.cff                   # Citation metadata (CFF v1.2.0)
 ├── app.py                         # Root Streamlit application entry point
-├── archive/                       # Preserved historical materials
-│   └── legacy_phase_1_scaffolds/  # Preserved Phase 1 exploration & prototypes
 ├── data/
 │   ├── raw/story_corpus.txt       # Canonical 34-sentence children's story corpus
 │   └── processed/                 # Tokenized corpora, vocabulary mappings

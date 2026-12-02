@@ -1,6 +1,5 @@
 """Unit tests for AnalyticsService querying Phase 5 artifacts."""
 
-import pytest
 
 from five_head_nlp.ui.analytics_service import AnalyticsService
 

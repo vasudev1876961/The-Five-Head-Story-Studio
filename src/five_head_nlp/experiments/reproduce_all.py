@@ -28,7 +28,6 @@ from five_head_nlp.experiments.aggregation import (
     export_per_story_metrics_csv,
     flatten_story_metrics,
 )
-from five_head_nlp.experiments.experiment_config import ExperimentConfig
 from five_head_nlp.experiments.experiment_registry import (
     get_experiment_config,
     list_all_experiments,

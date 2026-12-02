@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import random
 import time
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Tuple
 
 from five_head_nlp.experiments.metrics import compute_story_metrics
 from five_head_nlp.experiments.story_generator import detokenize_story

@@ -22,7 +22,6 @@ NLP-GAME-PROJECT/
 ├── CONTRIBUTING.md                          # Contributor workflow and guidelines
 ├── LICENSE                                  # MIT License
 ├── README.md                                # Top-level project overview and quickstart
-├── archive/legacy_phase_1_scaffolds/        # Quarantined Phase 1 exploration artifacts
 ├── data/
 │   ├── raw/story_corpus.txt                 # Immutable 34-sentence corpus (415 tokens, 120 vocab)
 │   └── processed/                           # Exported tokenized corpus & vocabulary reference JSON/CSV

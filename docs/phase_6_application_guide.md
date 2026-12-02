@@ -22,10 +22,10 @@ The application allows users to:
 - Standard virtual environment or conda environment
 
 ### 2.2 Dependencies
-Install the required packages from the repository root:
+Install the package and required dependencies from the repository root:
 
 ```powershell
-pip install -r requirements.txt
+pip install -e .
 ```
 
 ### 2.3 Running the Application

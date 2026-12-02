@@ -2,7 +2,6 @@
 
 import pytest
 
-from five_head_nlp.experiments.experiment_config import ExperimentConfig
 from five_head_nlp.experiments.experiment_registry import (
     EXPERIMENT_REGISTRY,
     get_experiment_config,

@@ -1,6 +1,5 @@
 """Unit tests for BigramModel implementation and mathematical verification."""
 
-import math
 import pytest
 
 from five_head_nlp.models.bigram import BigramModel

@@ -1,9 +1,7 @@
 """Unit tests for HeadOrchestrator."""
 
-import pytest
 
 from five_head_nlp.heads.head_orchestrator import HeadOrchestrator
-from five_head_nlp.heads.scoring_config import ScoringConfig
 from five_head_nlp.prediction.prediction_result import CandidateToken
 
 

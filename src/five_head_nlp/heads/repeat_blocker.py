@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import math
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 from five_head_nlp.heads.base_head import BaseHead
 from five_head_nlp.heads.head_result import HeadScore

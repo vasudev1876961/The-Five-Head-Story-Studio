@@ -13,7 +13,6 @@ from __future__ import annotations
 
 from collections import Counter
 from pathlib import Path
-from typing import Any
 
 import matplotlib
 matplotlib.use("Agg")  # Non-interactive backend for headless execution

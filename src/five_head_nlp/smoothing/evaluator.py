@@ -19,7 +19,6 @@ from typing import (
 
 from five_head_nlp.models.bigram import BigramModel
 from five_head_nlp.models.trigram import TrigramModel
-from five_head_nlp.models.unigram import UnigramModel
 from five_head_nlp.probability.mle import NGramProbabilityEngine
 from five_head_nlp.smoothing.add_k import AddKSmoother
 from five_head_nlp.smoothing.backoff import BackoffSmoother

@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import pytest
 
-from five_head_nlp.tokenization import CorpusLoader, Vocabulary
+from five_head_nlp.tokenization import CorpusLoader
 from five_head_nlp.evaluation import CorpusStatistics
 
 

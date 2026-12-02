@@ -12,7 +12,6 @@ import csv
 import json
 import sys
 from pathlib import Path
-from typing import Any
 
 # Ensure src is on sys.path if executed directly
 src_dir = Path(__file__).resolve().parents[2]

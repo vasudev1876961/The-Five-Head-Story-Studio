@@ -4,7 +4,6 @@ import math
 import pytest
 
 from five_head_nlp.prediction.candidate_ranker import CandidateRanker
-from five_head_nlp.prediction.prediction_result import CandidateToken
 
 
 class TestCandidateRanker:

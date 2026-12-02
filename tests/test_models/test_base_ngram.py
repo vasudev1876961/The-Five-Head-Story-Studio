@@ -1,13 +1,11 @@
 """Unit tests for BaseNGramModel abstract base and common interface."""
 
 import pytest
-from pathlib import Path
 
 from five_head_nlp.models.base_ngram import BaseNGramModel
 from five_head_nlp.models.unigram import UnigramModel
 from five_head_nlp.models.bigram import BigramModel
 from five_head_nlp.models.trigram import TrigramModel
-from five_head_nlp.tokenization.corpus_loader import CorpusLoader
 
 
 class DummyNGramModel(BaseNGramModel):

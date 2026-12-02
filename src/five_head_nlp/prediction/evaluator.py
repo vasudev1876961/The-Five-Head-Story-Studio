@@ -7,7 +7,6 @@ import time
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from five_head_nlp.models.trigram import TrigramModel
-from five_head_nlp.prediction.decoding import BaseDecoder
 from five_head_nlp.prediction.predictor import NextTokenPredictor
 from five_head_nlp.smoothing.backoff import BackoffSmoother
 from five_head_nlp.tokenization.corpus_loader import CorpusLoader

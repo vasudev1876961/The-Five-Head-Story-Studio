@@ -4,11 +4,10 @@ from __future__ import annotations
 
 import csv
 import json
-import math
 import random
 import time
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List
 
 import matplotlib
 matplotlib.use("Agg")
@@ -18,11 +17,9 @@ from five_head_nlp.models.bigram import BigramModel
 from five_head_nlp.models.trigram import TrigramModel
 from five_head_nlp.models.unigram import UnigramModel
 from five_head_nlp.prediction.evaluator import PredictionEvaluator
-from five_head_nlp.prediction.generation_state import GenerationState
 from five_head_nlp.prediction.predictor import NextTokenPredictor
 from five_head_nlp.prediction.temperature import TemperatureDecoder
 from five_head_nlp.smoothing.backoff import BackoffSmoother
-from five_head_nlp.smoothing.interpolation import InterpolationSmoother
 from five_head_nlp.smoothing.laplace import LaplaceSmoother
 from five_head_nlp.tokenization.corpus_loader import CorpusLoader
 

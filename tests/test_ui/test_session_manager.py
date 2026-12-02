@@ -1,6 +1,5 @@
 """Unit tests for UI SessionManager."""
 
-import pytest
 
 from five_head_nlp.ui.session_manager import SessionManager
 

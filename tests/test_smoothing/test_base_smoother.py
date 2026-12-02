@@ -4,9 +4,7 @@ import math
 import pytest
 
 from five_head_nlp.models.bigram import BigramModel
-from five_head_nlp.models.unigram import UnigramModel
 from five_head_nlp.probability.mle import NGramProbabilityEngine
-from five_head_nlp.smoothing.base_smoother import BaseSmoother
 from five_head_nlp.smoothing.laplace import LaplaceSmoother
 from five_head_nlp.tokenization.vocabulary import Vocabulary
 

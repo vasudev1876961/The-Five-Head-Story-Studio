@@ -2,7 +2,6 @@
 
 import math
 import pytest
-from pathlib import Path
 
 from five_head_nlp.smoothing.evaluator import SmoothingEvaluator
 

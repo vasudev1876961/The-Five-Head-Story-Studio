@@ -6,7 +6,7 @@ import csv
 import statistics
 from collections import defaultdict
 from pathlib import Path
-from typing import Any, Dict, List, Sequence, Tuple
+from typing import Any, Dict, List, Sequence
 
 from five_head_nlp.experiments.story_generator import GeneratedStory
 

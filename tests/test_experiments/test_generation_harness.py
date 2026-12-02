@@ -1,6 +1,5 @@
 """Integration tests for story generation and harness."""
 
-import pytest
 
 from five_head_nlp.experiments.experiment_registry import get_experiment_config
 from five_head_nlp.experiments.generation_harness import GenerationHarness

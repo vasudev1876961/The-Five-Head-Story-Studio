@@ -2,12 +2,10 @@
 
 import pytest
 
-from five_head_nlp.models.bigram import BigramModel
 from five_head_nlp.models.trigram import TrigramModel
 from five_head_nlp.prediction.evaluator import PredictionEvaluator
 from five_head_nlp.prediction.predictor import NextTokenPredictor
 from five_head_nlp.smoothing.backoff import BackoffSmoother
-from five_head_nlp.smoothing.interpolation import InterpolationSmoother
 from five_head_nlp.tokenization.corpus_loader import CorpusLoader
 
 

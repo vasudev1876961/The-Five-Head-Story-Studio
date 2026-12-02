@@ -1,6 +1,5 @@
 """Unit tests for TrigramModel implementation and mathematical verification."""
 
-import math
 import pytest
 
 from five_head_nlp.models.trigram import TrigramModel

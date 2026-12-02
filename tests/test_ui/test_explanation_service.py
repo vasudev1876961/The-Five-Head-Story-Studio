@@ -1,6 +1,5 @@
 """Unit tests for ExplanationService and Hamilton breakdown."""
 
-import pytest
 
 from five_head_nlp.ui.explanation_service import ExplanationService
 

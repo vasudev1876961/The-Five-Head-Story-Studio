@@ -27,7 +27,6 @@ from collections import Counter, defaultdict
 from typing import (
     Any,
     Dict,
-    Iterable,
     List,
     Optional,
     Sequence,

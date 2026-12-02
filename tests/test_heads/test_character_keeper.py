@@ -1,9 +1,7 @@
 """Unit tests for Head 2 — Character Keeper."""
 
-import pytest
 
 from five_head_nlp.heads.character_keeper import CharacterKeeper
-from five_head_nlp.heads.scoring_config import CharacterConfig
 from five_head_nlp.prediction.prediction_result import CandidateToken
 
 

@@ -1,6 +1,5 @@
 """Unit tests for Head 4 — Action Booster."""
 
-import pytest
 
 from five_head_nlp.heads.action_booster import ActionBooster
 from five_head_nlp.prediction.prediction_result import CandidateToken

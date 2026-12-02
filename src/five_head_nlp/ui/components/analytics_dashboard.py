@@ -3,8 +3,6 @@
 from __future__ import annotations
 
 import matplotlib.pyplot as plt
-import numpy as np
-import pandas as pd
 import streamlit as st
 
 from five_head_nlp.ui.analytics_service import AnalyticsService

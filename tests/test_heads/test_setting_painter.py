@@ -1,8 +1,6 @@
 """Unit tests for Head 3 — Setting Painter."""
 
-import pytest
 
-from five_head_nlp.heads.scoring_config import SettingConfig
 from five_head_nlp.heads.setting_painter import SettingPainter
 from five_head_nlp.prediction.prediction_result import CandidateToken
 

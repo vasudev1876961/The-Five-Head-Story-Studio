@@ -8,7 +8,7 @@ from dataclasses import asdict, dataclass
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from five_head_nlp.experiments.experiment_config import ExperimentConfig
-from five_head_nlp.experiments.metrics import StoryMetrics, compute_story_metrics
+from five_head_nlp.experiments.metrics import compute_story_metrics
 from five_head_nlp.heads.head_orchestrator import HeadOrchestrator
 from five_head_nlp.models.trigram import TrigramModel
 from five_head_nlp.prediction import (

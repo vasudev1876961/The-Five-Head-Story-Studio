@@ -7,7 +7,7 @@ import json
 import math
 import zipfile
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict
 
 
 def validate_scratch_project(sb3_path: Path) -> Dict[str, Any]:

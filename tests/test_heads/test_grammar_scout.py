@@ -1,6 +1,5 @@
 """Unit tests for Head 1 — Grammar Scout."""
 
-import pytest
 
 from five_head_nlp.heads.grammar_scout import GrammarScout
 from five_head_nlp.prediction.prediction_result import CandidateToken

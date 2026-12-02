@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import time
-from typing import Any, Dict, List, Optional, Tuple, Union
+from typing import Dict, List, Optional, Tuple
 
 from five_head_nlp.heads.action_booster import ActionBooster
 from five_head_nlp.heads.base_head import BaseHead
@@ -11,7 +11,6 @@ from five_head_nlp.heads.character_keeper import CharacterKeeper
 from five_head_nlp.heads.grammar_scout import GrammarScout
 from five_head_nlp.heads.hamilton_apportionment import HamiltonApportionment  # check import path below
 from five_head_nlp.heads.head_result import (
-    FusedCandidate,
     HeadScore,
     OrchestratorResult,
 )

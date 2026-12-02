@@ -18,7 +18,6 @@ where reserved probability mass beta(h) and normalization factor alpha(h) are:
 
 from __future__ import annotations
 
-import math
 from typing import (
     Any,
     Dict,
